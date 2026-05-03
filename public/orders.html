@@ -1,0 +1,44 @@
+<!--<h2>My Orders</h2>
+<div id="orders"></div>
+
+<script>
+fetch("/api/orders")
+  .then(res => res.json())
+  .then(data => {
+    const container = document.getElementById("orders");
+
+    data.forEach(order => {
+      container.innerHTML += `
+        <div>
+          <p>Total: ₹${order.totalAmount}</p>
+        </div>
+      `;
+    });
+  });
+</script>-->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>ShopEasy</h2>
+  <a href="index.html">Home</a>
+</div>
+
+<h2 style="padding:20px;">Your Orders 📦</h2>
+
+<div id="orders"></div>
+<div class="nav-right">
+  <span id="user-name"></span>
+  <a href="login.html" id="login-link">Login</a>
+  <a href="#" onclick="logout()">Logout</a>
+  <a href="orders.html">Orders</a>
+  <a href="cart.html">Cart 🛒</a>
+</div>
+<script src="orders.js"></script>
+</body>
+</html>
